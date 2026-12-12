@@ -1,4 +1,24 @@
-# Lunetta
+<p align="center">
+  <img src=".github/assets/banner.svg" alt="Lunetta. Frames for screenshots, drawn from numbers." width="100%">
+</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/lunetta"><img alt="npm version" src="https://img.shields.io/npm/v/lunetta?style=flat-square&labelColor=0b0b0b&color=f0703c"></a>
+  <a href="https://www.npmjs.com/package/lunetta"><img alt="npm downloads per month" src="https://img.shields.io/npm/dm/lunetta?style=flat-square&labelColor=0b0b0b&color=f0703c"></a>
+  <a href="https://bundlephobia.com/package/lunetta"><img alt="minified and gzipped size" src="https://img.shields.io/bundlephobia/minzip/lunetta?style=flat-square&labelColor=0b0b0b&color=f0703c&label=min%2Bgzip"></a>
+  <a href="https://github.com/AkshitTiwarii/lunetta/blob/main/package.json"><img alt="zero dependencies" src="https://img.shields.io/badge/dependencies-0-f0703c?style=flat-square&labelColor=0b0b0b"></a>
+  <a href="https://github.com/AkshitTiwarii/lunetta/blob/main/src/index.d.ts"><img alt="TypeScript types included" src="https://img.shields.io/badge/types-included-f0703c?style=flat-square&labelColor=0b0b0b&logo=typescript&logoColor=white"></a>
+  <a href="https://github.com/AkshitTiwarii/lunetta/blob/main/LICENSE"><img alt="MIT licence" src="https://img.shields.io/github/license/AkshitTiwarii/lunetta?style=flat-square&labelColor=0b0b0b&color=f0703c"></a>
+  <a href="https://github.com/AkshitTiwarii/lunetta/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/AkshitTiwarii/lunetta?style=flat-square&labelColor=0b0b0b&color=f0703c&logo=github&logoColor=white"></a>
+  <a href="https://github.com/sponsors/AkshitTiwarii"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/sponsor-%E2%99%A5-f0703c?style=flat-square&labelColor=0b0b0b&logo=githubsponsors&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <a href="https://lunetta.akshittiwari.cv"><b>Website</b></a>&nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://www.npmjs.com/package/lunetta"><b>npm</b></a>&nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://github.com/AkshitTiwarii/lunetta/issues"><b>Issues</b></a>&nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://github.com/sponsors/AkshitTiwarii"><b>Sponsor</b></a>
+</p>
 
 ![Five Lunetta frames side by side: a monitor, a laptop, a tablet, a phone and a watch, each with a screen inside](./media/lunetta.png)
 
@@ -246,6 +266,10 @@ npm test          # runs the tests
 npm run build     # writes the types and the browser bundles in dist
 npm run sheet     # draws a contact sheet of every frame
 ```
+
+## Support
+
+If Lunetta makes your screenshots look more finished, you can support the work by [sponsoring me on GitHub](https://github.com/sponsors/AkshitTiwarii). A star on this repository also helps other people find it, and bug reports and ideas are welcome in the [issues](https://github.com/AkshitTiwarii/lunetta/issues).
 
 ## Licence
 
