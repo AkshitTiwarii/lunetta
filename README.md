@@ -4,8 +4,6 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/package/lunetta"><img alt="npm version" src="https://img.shields.io/npm/v/lunetta?style=flat-square&labelColor=0b0b0b&color=f0703c"></a>
-  <a href="https://www.npmjs.com/package/lunetta"><img alt="npm downloads per month" src="https://img.shields.io/npm/dm/lunetta?style=flat-square&labelColor=0b0b0b&color=f0703c"></a>
-  <a href="https://bundlephobia.com/package/lunetta"><img alt="minified and gzipped size" src="https://img.shields.io/bundlephobia/minzip/lunetta?style=flat-square&labelColor=0b0b0b&color=f0703c&label=min%2Bgzip"></a>
   <a href="https://github.com/AkshitTiwarii/lunetta/blob/main/package.json"><img alt="zero dependencies" src="https://img.shields.io/badge/dependencies-0-f0703c?style=flat-square&labelColor=0b0b0b"></a>
   <a href="https://github.com/AkshitTiwarii/lunetta/blob/main/src/index.d.ts"><img alt="TypeScript types included" src="https://img.shields.io/badge/types-included-f0703c?style=flat-square&labelColor=0b0b0b&logo=typescript&logoColor=white"></a>
   <a href="https://github.com/AkshitTiwarii/lunetta/blob/main/LICENSE"><img alt="MIT licence" src="https://img.shields.io/github/license/AkshitTiwarii/lunetta?style=flat-square&labelColor=0b0b0b&color=f0703c"></a>
