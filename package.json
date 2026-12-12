@@ -1,0 +1,113 @@
+{
+  "name": "lunetta",
+  "version": "0.1.0",
+  "description": "Frames for screenshots, drawn from numbers. Phones, laptops, browsers, windows, watches and prints in one small package for HTML, React, Vue, Svelte and READMEs.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Akshit Tiwari <akshittiwari29@gmail.com> (https://akshittiwari.cv)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AkshitTiwarii/lunetta.git"
+  },
+  "homepage": "https://github.com/AkshitTiwarii/lunetta#readme",
+  "bugs": {
+    "url": "https://github.com/AkshitTiwarii/lunetta/issues"
+  },
+  "keywords": [
+    "device frame",
+    "device mockup",
+    "mockup",
+    "screenshot",
+    "browser frame",
+    "phone frame",
+    "laptop mockup",
+    "svg",
+    "react",
+    "vue",
+    "svelte",
+    "web component",
+    "readme",
+    "cli"
+  ],
+  "sideEffects": [
+    "./src/element.js"
+  ],
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "bin": {
+    "lunetta": "bin/lunetta.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./react": {
+      "types": "./src/react.d.ts",
+      "default": "./src/react.js"
+    },
+    "./vue": {
+      "types": "./src/vue.d.ts",
+      "default": "./src/vue.js"
+    },
+    "./svelte": {
+      "types": "./src/svelte/index.d.ts",
+      "svelte": "./src/svelte/index.js",
+      "default": "./src/svelte/index.js"
+    },
+    "./element": {
+      "types": "./src/element.d.ts",
+      "default": "./src/element.js"
+    },
+    "./behaviors": {
+      "types": "./src/behaviors.d.ts",
+      "default": "./src/behaviors.js"
+    },
+    "./image": {
+      "types": "./src/image.d.ts",
+      "default": "./src/image.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "bin",
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "types": "node tools/types.mjs",
+    "build": "node tools/types.mjs && node tools/bundle.mjs",
+    "sheet": "node tools/sheet.mjs"
+  },
+  "peerDependencies": {
+    "react": ">=17",
+    "svelte": ">=4",
+    "vue": ">=3"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "svelte": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "esbuild": "^0.28.0",
+    "happy-dom": "^21.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "svelte": "^5.60.2",
+    "vue": "^3.5.47"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
