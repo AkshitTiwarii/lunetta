@@ -1,0 +1,72 @@
+# lunetta
+
+> Frame a screenshot in a phone, laptop or browser window.
+
+Zero direct runtime dependencies. Peers: react >=17 (optional), svelte >=4 (optional), vue >=3 (optional).
+
+Vanilla JavaScript / HTML. Use the DOM API after mount in React, Vue or Svelte. Entry points: lunetta/react, lunetta/vue, lunetta/svelte, lunetta/element.
+
+## Install
+
+```sh
+npm install lunetta
+```
+
+## Quick start
+
+```js
+import { svg } from 'lunetta';
+console.log(svg('laptop', { src: '/screenshot.png', alt: 'Dashboard' }));
+```
+
+## API
+
+```ts
+export function svg(frame: FrameId, options?: SvgOptions): string;
+export interface SvgOptions extends FrameOptions, ImageOptions {
+  pose?: Pose;
+  rotate?: number;
+  background?: Backdrop | (string & {});
+  padding?: number;
+  backgroundRadius?: number;
+  width?: number;
+  scroll?: boolean;
+  scrollDuration?: number;
+  imageWidth?: number;
+  imageHeight?: number;
+  title?: string;
+}
+export interface ImageOptions {
+  src?: string;
+  alt?: string;
+  fit?: 'cover' | 'contain' | 'fill';
+  position?: 'top' | 'center' | 'bottom';
+}
+export interface FrameOptions {
+  finish?: Finish;
+  color?: Color;
+  band?: Color;
+  accent?: Color;
+  bezel?: 'black' | 'white';
+  fill?: string;
+  theme?: 'light' | 'dark';
+  shadow?: Shadow | boolean;
+  landscape?: boolean;
+  glare?: boolean;
+  ratio?: number | string;
+  url?: string;
+  title?: string;
+  tabs?: string[];
+  caption?: string;
+  radius?: number;
+  uid?: string;
+}
+```
+
+See ./src/index.d.ts for referenced types and overloads.
+
+## Links
+
+- [Playground and docs](https://lunetta.akshittiwari.cv)
+- [GitHub](https://github.com/AkshitTiwarii/lunetta)
+- [Akshit Tiwari](https://akshittiwari.cv)

@@ -1,14 +1,22 @@
-<p align="center">
-  <img src=".github/assets/banner.svg" alt="Lunetta. Frames for screenshots, drawn from numbers." width="100%">
-</p>
+[![npm](https://img.shields.io/npm/v/lunetta?style=flat-square)](https://www.npmjs.com/package/lunetta) [![Weekly downloads](https://img.shields.io/npm/dw/lunetta?style=flat-square)](https://www.npmjs.com/package/lunetta) [![Bundle size](https://img.shields.io/bundlephobia/minzip/lunetta?style=flat-square)](https://bundlephobia.com/package/lunetta) [![Direct dependencies](https://img.shields.io/badge/dependencies-0-238636?style=flat-square)](https://www.npmjs.com/package/lunetta?activeTab=dependencies) [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/AkshitTiwarii/lunetta/blob/main/LICENSE) [![GitHub stars](https://img.shields.io/github/stars/AkshitTiwarii/lunetta?style=flat-square)](https://github.com/AkshitTiwarii/lunetta/stargazers)
+
+# Lunetta
+
+Frame a screenshot in a phone, laptop or browser window.
+
+**[Try the live playground](https://lunetta.akshittiwari.cv)** · [Akshit Tiwari](https://akshittiwari.cv)
+
+```sh
+npm install lunetta
+```
+
+```js
+import { svg } from 'lunetta';
+console.log(svg('laptop', { src: '/screenshot.png', alt: 'Dashboard' }));
+```
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/lunetta"><img alt="npm version" src="https://img.shields.io/npm/v/lunetta?style=flat-square&labelColor=0b0b0b&color=f0703c"></a>
-  <a href="https://github.com/AkshitTiwarii/lunetta/blob/main/package.json"><img alt="zero dependencies" src="https://img.shields.io/badge/dependencies-0-f0703c?style=flat-square&labelColor=0b0b0b"></a>
-  <a href="https://github.com/AkshitTiwarii/lunetta/blob/main/src/index.d.ts"><img alt="TypeScript types included" src="https://img.shields.io/badge/types-included-f0703c?style=flat-square&labelColor=0b0b0b&logo=typescript&logoColor=white"></a>
-  <a href="https://github.com/AkshitTiwarii/lunetta/blob/main/LICENSE"><img alt="MIT licence" src="https://img.shields.io/github/license/AkshitTiwarii/lunetta?style=flat-square&labelColor=0b0b0b&color=f0703c"></a>
-  <a href="https://github.com/AkshitTiwarii/lunetta/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/AkshitTiwarii/lunetta?style=flat-square&labelColor=0b0b0b&color=f0703c&logo=github&logoColor=white"></a>
-  <a href="https://github.com/sponsors/AkshitTiwarii"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/sponsor-%E2%99%A5-f0703c?style=flat-square&labelColor=0b0b0b&logo=githubsponsors&logoColor=white"></a>
+  <img src="https://raw.githubusercontent.com/AkshitTiwarii/lunetta/main/.github/assets/banner.svg" alt="Lunetta. Frames for screenshots, drawn from numbers." width="100%">
 </p>
 
 <p align="center">
@@ -272,3 +280,11 @@ If Lunetta makes your screenshots look more finished, you can support the work b
 ## Licence
 
 Lunetta is free and open source under the MIT licence. It is made by [Akshit Tiwari](https://akshittiwari.cv).
+
+## More Open-Source Libraries by Akshit Tiwari
+
+[Pocket Worlds](https://pocketworld.akshittiwari.cv) · [Presence](https://presence.akshittiwari.cv) · [Blinkkin](https://blinkkin.akshittiwari.cv) · [Doodlekit](https://doodlekit.akshittiwari.cv)  
+[Chartcoal](https://chartcoal.akshittiwari.cv) · [Decoupage](https://decoupage.akshittiwari.cv) · [Holofoil](https://holofoil.akshittiwari.cv) · [Keyart](https://keyart.akshittiwari.cv)  
+[Partenza](https://partenza.akshittiwari.cv) · [Penned](https://penned.akshittiwari.cv) · [Toran](https://toran.akshittiwari.cv)
+
+[Explore the collection](https://akshittiwari.cv) · If this saved you time, drop a [⭐ on GitHub](https://github.com/AkshitTiwarii/lunetta) or follow [@akshittiwarii](https://x.com/akshittiwarii).

@@ -1,33 +1,34 @@
 {
   "name": "lunetta",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Frames for screenshots, drawn from numbers. Phones, laptops, browsers, windows, watches and prints in one small package for HTML, React, Vue, Svelte and READMEs.",
   "type": "module",
   "license": "MIT",
-  "author": "Akshit Tiwari <akshittiwari29@gmail.com> (https://akshittiwari.cv)",
+  "author": {
+    "name": "Akshit Tiwari",
+    "email": "akshittiwari29@gmail.com",
+    "url": "https://akshittiwari.cv"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AkshitTiwarii/lunetta.git"
   },
-  "homepage": "https://github.com/AkshitTiwarii/lunetta#readme",
+  "homepage": "https://lunetta.akshittiwari.cv",
   "bugs": {
     "url": "https://github.com/AkshitTiwarii/lunetta/issues"
   },
   "keywords": [
-    "device frame",
-    "device mockup",
-    "mockup",
-    "screenshot",
-    "browser frame",
-    "phone frame",
-    "laptop mockup",
+    "device-frames",
+    "screenshots",
+    "mockups",
     "svg",
+    "phone",
+    "browser",
     "react",
     "vue",
     "svelte",
-    "web component",
-    "readme",
-    "cli"
+    "zero-dependency",
+    "akshittiwari"
   ],
   "sideEffects": [
     "./src/element.js"
@@ -74,7 +75,8 @@
     "bin",
     "dist",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "llms.txt"
   ],
   "scripts": {
     "test": "node --test",
@@ -109,5 +111,15 @@
   },
   "engines": {
     "node": ">=18"
-  }
+  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/AkshitTiwarii"
+    },
+    {
+      "type": "individual",
+      "url": "https://akshittiwari.cv"
+    }
+  ]
 }

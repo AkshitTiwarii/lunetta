@@ -136,7 +136,10 @@ export interface SceneOptions extends Pick<SvgOptions, 'finish' | 'color' | 'sha
   src?: string[];
 }
 
-/** One self-contained SVG with the frame, the picture and the shadow. */
+/** One self-contained SVG with the frame, the picture and the shadow.
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
+ */
 export function svg(frame: FrameId, options?: SvgOptions): string;
 /** An HTML string that scales with its container. */
 export function html(frame: FrameId, options?: HtmlOptions): string;

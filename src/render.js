@@ -218,6 +218,10 @@ export const backdropNames = Object.keys(backgrounds);
 export const backdrop = (name) => backgrounds[name] || null;
 
 // One self-contained SVG: frame, picture and shadow together. This is what a README can show.
+/** Frame a screenshot in a phone, laptop or browser window.
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
+ */
 export function svg(id, opts = {}) {
   const uid = uidOf(id, opts);
   const L = layers(id, { ...opts, uid });
