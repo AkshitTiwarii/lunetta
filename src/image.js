@@ -1,3 +1,4 @@
+/*! lunetta v0.1.1 | MIT License | https://akshittiwari.cv */
 // Reads the type and pixel size of an image from its first bytes. Used by the CLI and the image link.
 export function probe(buf) {
   const b = buf instanceof Uint8Array ? buf : new Uint8Array(buf);

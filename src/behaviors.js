@@ -1,3 +1,4 @@
+/*! lunetta v0.1.1 | MIT License | https://akshittiwari.cv */
 // Optional motion for frames in the browser. Both respect the reduced motion setting.
 const calm = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 

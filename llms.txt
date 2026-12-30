@@ -70,3 +70,5 @@ See ./src/index.d.ts for referenced types and overloads.
 - [Playground and docs](https://lunetta.akshittiwari.cv)
 - [GitHub](https://github.com/AkshitTiwarii/lunetta)
 - [Akshit Tiwari](https://akshittiwari.cv)
+
+[Canonical documentation](https://akshittiwari.cv/libraries/lunetta) · [Community showcase](https://akshittiwari.cv/showcase)

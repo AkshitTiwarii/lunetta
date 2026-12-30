@@ -1,3 +1,4 @@
+/*! lunetta v0.1.1 | MIT License | https://akshittiwari.cv */
 // import { Frame } from 'lunetta/react'
 import { createElement as h, useEffect, useMemo, useRef } from 'react';
 import { layers, styles, poseCSS } from './render.js';

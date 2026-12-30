@@ -7,13 +7,13 @@
   "author": {
     "name": "Akshit Tiwari",
     "email": "akshittiwari29@gmail.com",
-    "url": "https://akshittiwari.cv"
+    "url": "https://akshittiwari.cv/libraries/lunetta"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AkshitTiwarii/lunetta.git"
   },
-  "homepage": "https://lunetta.akshittiwari.cv",
+  "homepage": "https://akshittiwari.cv/libraries/lunetta",
   "bugs": {
     "url": "https://github.com/AkshitTiwarii/lunetta/issues"
   },
@@ -68,7 +68,11 @@
       "types": "./src/image.d.ts",
       "default": "./src/image.js"
     },
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./credit": {
+      "types": "./credit.d.mts",
+      "default": "./credit.mjs"
+    }
   },
   "files": [
     "src",
@@ -76,7 +80,9 @@
     "dist",
     "README.md",
     "LICENSE",
-    "llms.txt"
+    "llms.txt",
+    "credit.mjs",
+    "credit.d.mts"
   ],
   "scripts": {
     "test": "node --test",
@@ -119,7 +125,7 @@
     },
     {
       "type": "individual",
-      "url": "https://akshittiwari.cv"
+      "url": "https://akshittiwari.cv/libraries/lunetta"
     }
   ]
 }

@@ -1,3 +1,4 @@
+/*! lunetta v0.1.1 | MIT License | https://akshittiwari.cv */
 // <lunetta-frame frame="phone" src="shot.png"></lunetta-frame>
 // Works in plain HTML and in any framework. Put anything inside it to use that as the screen.
 import { layers, styles, poseCSS } from './render.js';

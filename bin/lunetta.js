@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/*! lunetta v0.1.1 | MIT License | https://akshittiwari.cv */
 // lunetta shot.png --frame phone --out framed.svg
 import { readFile, writeFile } from 'node:fs/promises';
 import { basename, extname, resolve } from 'node:path';

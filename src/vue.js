@@ -1,3 +1,4 @@
+/*! lunetta v0.1.1 | MIT License | https://akshittiwari.cv */
 // import { Frame } from 'lunetta/vue'
 import { defineComponent, h, computed, ref, watchEffect, onBeforeUnmount } from 'vue';
 import { layers, styles, poseCSS } from './render.js';
